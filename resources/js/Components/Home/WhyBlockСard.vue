@@ -1,12 +1,10 @@
 <script setup lang="ts">
 import Description from '../Main/Text/Description.vue';
 
-interface Props {
-    title: string,
+const props = defineProps<{
+    title: string
     description: string
-}
-
-defineProps<Props>()
+}>()
 </script>
 
 <template>

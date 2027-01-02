@@ -5,7 +5,7 @@ import Header from '@/Components/Main/Header/Index.vue'
 <template>
     <Header />
 
-    <main class="w-2/3 mx-auto py-4">
+    <main class="py-4">
         <slot />
     </main>
 </template>
